@@ -1,0 +1,12 @@
+{
+  "name": "campus-sleep-pilot",
+  "version": "0.2.0",
+  "private": true,
+  "description": "校园睡 · installable bilingual PWA with an invite-only shared Tree Hollow pilot backend",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

@@ -1,0 +1,17 @@
+services:
+  campus-sleep:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      HOST: 0.0.0.0
+      PORT: 4173
+      PILOT_DB_PATH: /app/data/pilot.sqlite
+    ports:
+      - "4173:4173"
+    volumes:
+      - campus-sleep-data:/app/data
+
+volumes:
+  campus-sleep-data:
